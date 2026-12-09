@@ -1,70 +1,29 @@
+# Parikshit Choudhary
 
-<h1 align="center">Hey, I'm Parikshit 👋</h1>
-<h3 align="center">|CS Undergraduate 2nd Year|</h3>
+Computer science undergraduate at Dayananda Sagar College of Engineering, Bengaluru. I build web apps and backend features for practical, real-time workflows.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NanoSolver&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <br/>
-  Computer Science student at Dayananda Sagar College of Engineering, Bangalore.
-  <br/>
-  Learning by building projects, writing code, and solving problems.
-</p>
+## Selected work
 
----
+### [SafeStride](https://github.com/NanoSolver/SafeSteps) · Walking routes and trusted-contact check-ins
 
-## 👨‍💻 About Me
+A college prototype for planning walks, viewing community reports, and sharing check-in status with a trusted contact. The [project guide](https://github.com/NanoSolver/SafeSteps#readme) covers the demo flow and its limits.
 
-- 🎓 2nd year Computer Science student at DSCE, Bangalore
-- 💻 Exploring software development and Data Structures & Algorithms
-- 🐍 Currently working with Python and C
-- 🛠️ Building projects and learning new technologies
-- 🎯 Interested in Machine Learning and backend development
+My contributions include the [mapped road-concern layer](https://github.com/NanoSolver/SafeSteps/commit/c7c24e9c6bbe5b45e226a83cc752cf1feeff5c1f), [Safe Haven improvements](https://github.com/NanoSolver/SafeSteps/commit/512c668949638bd35b55a0103d05b09591548547), and [route comparison refinements](https://github.com/NanoSolver/SafeSteps/commit/33a78df96f78e0348c7d6b009f790b4c911be6b1).
 
----
+**Project stack:** JavaScript, Node.js, SQLite, Leaflet.
 
-## 🧰 Languages & Tools
+### [Escrow Project](https://github.com/d-luigi/escrow-project) · Blockchain escrow with AI-assisted review
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,java,git,github,vscode,linux" />
-</p>
+A team project that combines a web frontend, an escrow contract, and an AI review service. My merged contributions include [MetaMask sign-in](https://github.com/d-luigi/escrow-project/pull/3), [OpenRouter integration](https://github.com/d-luigi/escrow-project/pull/4), [frontend and judge upgrades](https://github.com/d-luigi/escrow-project/pull/8), and [Sepolia deployment preparation](https://github.com/d-luigi/escrow-project/pull/9).
+
+**Project stack:** Next.js, Go, Python, Solidity.
+
+### [MediLink](https://github.com/NanoSolver/2nd_sem_idt) · Real-time ambulance-to-doctor updates
+
+A classroom prototype for sending patient details from a nurse interface to a doctor interface, with alerts and notes flowing back. It uses Express and Socket.IO for the real-time exchange. It is a demo and should not be used with real patient data.
+
+**Project stack:** Node.js, Express, Socket.IO.
 
 ---
 
-## 🚀 Projects
-
-<!-- Add your best repositories here as you complete them. -->
-
-
-### [Escrow Project](https://github.com/d-luigi/escrow-project)
-
-Contributing to a blockchain-based escrow project with AI-powered
-judging and a web frontend.
-
-- Integrated MetaMask-based sign-in.
-- Switched the AI judge to OpenRouter.
-- Improved the frontend and multi-LLM judging workflow.
-- Contributed to Sepolia testnet deployment preparation.
-
-**Focus:** Web3 · LLM Integration · Backend
-
-- **MediLink** — An ambulance-side interface for recording patient
-  vitals and sharing estimated arrival times.
-
----
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=NanoSolver&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanoSolver&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <i>Learning, building, and getting better one commit at a time.</i>
-</p>
-
+[Explore my repositories](https://github.com/NanoSolver?tab=repositories)
